@@ -307,4 +307,5 @@ tags: [CCNA]
 <div class="box blue">
 <p>بكده نكون قفلنا أساسيات الـ <span class="t">Networking Models</span> بالكامل، وجاهزين ندخل في تفاصيل الـ <span class="t">Ethernet</span> والـ <span class="t">Switching</span> في السيشنز الجاية.</p>
 </div>
+  
 </div>
