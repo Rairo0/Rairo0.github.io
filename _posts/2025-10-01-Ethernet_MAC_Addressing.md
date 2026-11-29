@@ -201,5 +201,4 @@ tags: [CCNA]
 <div class="line red">FCS Trailer    → Error Detection Only (CRC-32) — Drops corrupted frames</div>
 <div class="line purple">MAC Address    → 48 Bits (12 Hex) = 24-bit OUI + 24-bit Vendor ID</div>
 <div class="line green">Address Types  → Unicast (1-to-1) | Broadcast (FF:FF:FF:FF:FF:FF) | Multicast (01:00:5E...)</div>
-
 </div>
