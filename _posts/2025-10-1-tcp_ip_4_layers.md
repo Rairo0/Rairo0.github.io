@@ -1,7 +1,7 @@
 ---
-title: "CCNA: TCP/IP Model (4 Layers)"
+title: "006-CCNA: TCP/IP Model (4 Layers)"
 date: 2025-10-1
-categories: [Networking, CCNA]
+categories: [CCNA]
 tags: [CCNA]
 ---
 
