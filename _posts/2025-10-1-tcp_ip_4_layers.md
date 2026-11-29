@@ -79,7 +79,6 @@ tags: [CCNA]
 .ccna .seq .msg .wire{flex:0 0 2px;width:100%;min-width:0;margin:8px 0 0}
 </style>
 <div class="ccna" dir="rtl">
-<h2 class="sec">سكريبت تسجيل <span class="t">CCNA</span> – <span class="t">Session 006: TCP/IP Model (4 Layers)</span></h2>
 <div class="box blue">
 <p>النهارده هنتكلم عن واحد من أهم المواضيع اللي بتربط كل اللي فات واللي جاي في الشبكات، وهو الـ <span class="t">TCP/IP Model</span>.</p>
 <p>في السيشن اللي فاتت اتكلمنا بالتفصيل عن الـ <span class="t">OSI Model</span> وعرفنا إنه بيتكون من 7 <span class="t">Layers</span>، وإنه <span class="t">Reference Model</span> بنستخدمه عشان نفهم الشبكات ونعمل <span class="t">Troubleshooting</span>.</p>
