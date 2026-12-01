@@ -1,9 +1,8 @@
 ---
-title: "CCNA: Ethernet Frame & MAC Address"
+title: "007-CCNA: Ethernet Frame & MAC Address"
 date: 2025-10-01
-categories: [Networking, CCNA]
-tags: [CCNA, Networking, Ethernet, Frame, MAC, OUI, FCS]
-image: /assets/img/posts/ccna/ethernet-mac.jpeg
+categories: [CCNA]
+tags: [CCNA]
 ---
 
 <style>
