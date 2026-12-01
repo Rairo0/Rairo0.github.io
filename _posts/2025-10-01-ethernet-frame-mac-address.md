@@ -241,6 +241,7 @@ image: /assets/img/posts/ccna/ethernet-mac.jpeg
 <li>إن الـ <span class="t">MAC Address</span> طوله 48 <span class="t">Bit</span> (12 رقم <span class="t">Hex</span>)، مقسوم نصين: 24 <span class="t">Bit</span> للـ <span class="t">OUI</span> (الشركة المصنعة) و 24 <span class="t">Bit</span> للـ <span class="t">Vendor Assigned</span>.</li>
 <li>والفرق بين <span class="t">Unicast</span> (1-to-1)، و <span class="t">Broadcast</span> (<span class="t">FF:FF:FF:FF:FF:FF</span>)، و <span class="t">Multicast</span> (<span class="t">01:00:5E...</span>).</li>
 </ul>
+
 </div>
 <div class="box blue">
 <p>في السيشن الجاية هنكمل أساسيات الـ <span class="t">LAN</span> وهنتكلم عن <span class="t">Duplex &amp; CSMA/CD</span>، وكمان هنشرح بروتوكولات <span class="t">ARP</span> و <span class="t">DNS</span> و <span class="t">ICMP (Ping)</span>.</p>
