@@ -4,7 +4,6 @@ date: 2025-10-01
 categories: [CCNA]
 tags: [CCNA]
 ---
-
 <style>
 .ccna{direction:rtl;text-align:right;line-height:1.95;font-size:1.02em}
 .ccna *{box-sizing:border-box}
