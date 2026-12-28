@@ -86,7 +86,7 @@ mermaid: true
 
 ```mermaid
 flowchart TD
-    IN["📩 وصول Ethernet Frame على Port X"] -> LEARN["1️⃣ Learning<br/>فحص Source MAC Address<br/>هل هو مسجّل في MAC Table؟"]
+    IN["📩 وصول Ethernet Frame على Port X"] --> LEARN["1️⃣ Learning<br/>فحص Source MAC Address<br/>هل هو مسجّل في MAC Table؟"]
     LEARN -->|"لا"| ADD["➕ إضافة Source MAC + Port X<br/>وضبط Aging Timer = 300s"]
     LEARN -->|"نعم"| RESET["🔄 تصفير / تجديد Aging Timer<br/>(أو تحديث البورت لو اتغير)"]
     ADD --> LOOKUP["2️⃣ Lookup<br/>فحص Destination MAC Address"]
