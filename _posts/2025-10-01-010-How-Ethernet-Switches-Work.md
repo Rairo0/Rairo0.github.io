@@ -93,7 +93,7 @@ flowchart TD
     RESET --> LOOKUP
     LOOKUP -->|"Broadcast (FFFF.FFFF.FFFF)<br/>أو Multicast"| FLOOD["📢 Flooding<br/>إرسال لكل البورتات في نفس الـ VLAN<br/>ما عدا Port X"]
     LOOKUP -->|"Unknown Unicast<br/>(غير موجود في الجدول)"| FLOOD
-    LOOKUP -->|"Known Unicast<br/>(موجود على Port Y)"| CHECKهل Port Y == Port X؟
+    LOOKUP -->|"Known Unicast<br/>(موجود على Port Y)"| CHECK{"هل Port Y == Port X؟"}
     CHECK -->|"لا (بورت مختلف)"| FWD["🎯 Forwarding<br/>إرسال للـ Port Y فقط"]
     CHECK -->|"نعم (نفس البورت)"| FILT["🚫 Filtering (Discard)<br/>تجاهل الـ Frame"]
 ```
