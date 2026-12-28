@@ -49,7 +49,7 @@ tags: [CCNA]
 <div class="ccna" dir="rtl">
 
 <div class="box blue">
-<div class="ttl">🎯 أهلاً بيك في Module 2: Switching &amp; VLANs</div>
+<div class="ttl">Module 2: Switching &amp; VLANs</div>
 <p>بعد ما خلّصنا <span class="t">Module 1</span> وفهمنا الأساسيات (الشبكات، الكابلات، الـ <span class="t">OSI Model</span>، والـ <span class="t">Ethernet Frame &amp; MAC Address</span>)، النهارده بنبدأ الشغل العملي الحقيقي على أجهزة <span class="t">Cisco Catalyst Switches</span>!</p>
 <p>في السيشن دي هنتعلم 4 حاجات أساسية مش هتقدر تشتغل على أي سويتش أو راوتر <span class="t">Cisco</span> من غيرهم:</p>
 <ul>
@@ -70,7 +70,7 @@ tags: [CCNA]
 </div>
 
 <div class="box purple">
-<div class="ttl">💡 تسمية الـ <span class="t">Interfaces</span> على سويتشات <span class="t">Cisco Catalyst</span></div>
+<div class="ttl"> تسمية الـ <span class="t">Interfaces</span> على سويتشات <span class="t">Cisco Catalyst</span></div>
 <p>السويتش فيه فتحات بنسميها <span class="t">Ports</span> أو <span class="t">Interfaces</span>. في أوامر <span class="t">Cisco IOS</span> كل بورت ليه <b>نوع</b> (حسب أقصى سرعة بيدعمها) و<b>رقم</b>:</p>
 <ul>
 <li>بورت سرعته <span class="t">10/100 Mbps</span> اسمه دايمًا <span class="t">FastEthernet</span> (اختصاره <span class="t">Fa</span>)، زي <span class="t">FastEthernet 0/1</span>.</li>
@@ -111,7 +111,7 @@ flowchart LR
 </div>
 
 <div class="box green">
-<div class="ttl">🔌 حالات توصيل كابل الـ <span class="t">Console</span> الثلاثة:</div>
+<div class="ttl"> حالات توصيل كابل الـ <span class="t">Console</span> الثلاثة:</div>
 <div class="step"><div class="num">1</div><div><b>كمبيوتر قديم (<span class="t">DB-9 Serial Port</span>) + سويتش بـ <span class="t">RJ-45 Console</span>:</b>
 <div class="sub">بنستخدم كابل <span class="t">Rollover Cable</span> (كابل بيقلب ترتيب الأطراف: <span class="t">Pin 1 → 8</span>، <span class="t">Pin 2 → 7</span>، <span class="t">Pin 3 → 6</span> وهكذا) مع محول <span class="t">RJ-45 to DB-9</span>.</div></div></div>
 <div class="step"><div class="num">2</div><div><b>كمبيوتر حديث (<span class="t">USB Port</span>) + سويتش بـ <span class="t">RJ-45 Console</span>:</b>
@@ -121,7 +121,7 @@ flowchart LR
 </div>
 
 <div class="box amber">
-<div class="ttl">⚙️ إعدادات برنامج الـ <span class="t">Terminal Emulator</span> الافتراضية (<span class="t">9600 8N1</span>)</div>
+<div class="ttl"> إعدادات برنامج الـ <span class="t">Terminal Emulator</span> الافتراضية (<span class="t">9600 8N1</span>)</div>
 <p>بعد ما توصل الكابل، بتفتح برنامج <span class="t">Terminal Emulator</span> (زي <span class="t">PuTTY</span> أو <span class="t">SecureCRT</span> أو <span class="t">Tera Term</span>) وتظبط إعدادات الـ <span class="t">Serial Port</span> عشان تطابق إعدادات السويتش الافتراضية:</p>
 <ul>
 <li>السرعة (<span class="t">Baud Rate</span>): <span class="t">9600 bits/second</span></li>
@@ -141,7 +141,7 @@ flowchart LR
 
 <div class="grid">
 <div class="box red">
-<div class="ttl">⚠️ <span class="t">Telnet</span> (غير آمن)</div>
+<div class="ttl"> <span class="t">Telnet</span> (غير آمن)</div>
 <ul>
 <li>بيشتغل بنظام <span class="t">Client/Server</span> على <span class="t">TCP Port 23</span>.</li>
 <li>مفعّل افتراضيًا كسيرفر في سويتشات <span class="t">Catalyst</span> (لكنه يحتاج إعداد <span class="t">IP</span> وباسورد للـ <span class="t">VTY</span> عشان يشتغل).</li>
@@ -150,7 +150,7 @@ flowchart LR
 </ul>
 </div>
 <div class="box green">
-<div class="ttl">🔒 <span class="t">SSH — Secure Shell</span> (الآمن والمعتمد)</div>
+<div class="ttl"> <span class="t">SSH — Secure Shell</span> (الآمن والمعتمد)</div>
 <ul>
 <li>بيشتغل على <span class="t">TCP Port 22</span>، وشكله الخارجي للمهندس زي <span class="t">Telnet</span> بالظبط.</li>
 <li><b>الميزة الحاسمة:</b> بيشفّر (<span class="t">Encrypts</span>) كل الرسائل اللي رايحة وجاية بما فيها بيانات تسجيل الدخول والأوامر.</li>
@@ -200,7 +200,7 @@ flowchart TD
 </table></div>
 
 <div class="box amber">
-<div class="ttl">⚡ فرق جوهري بين <span class="t">exit</span> و <span class="t">end / Ctrl+Z</span></div>
+<div class="ttl">فرق جوهري بين <span class="t">exit</span> و <span class="t">end / Ctrl+Z</span></div>
 <ul>
 <li>أمر <span class="t">exit</span> بيرجعك <b>خطوة واحدة بس لورا</b> (مثلاً من <span class="t">config-if</span> إلى <span class="t">config</span>).</li>
 <li>أمر <span class="t">end</span> أو اختصار <span class="t">Ctrl+Z</span> بيرجعك <b>مباشرةً</b> من أي <span class="t">Configuration Submode</span> إلى <span class="t">Privileged EXEC Mode (Switch#)</span> في خطوة واحدة!</li>
@@ -223,7 +223,7 @@ SW1(config)# end
 SW1#</div>
 
 <div class="box red">
-<div class="ttl">🚨 تنبيه مهم جدًا!</div>
+<div class="ttl">تنبيه مهم جدًا!</div>
 <p>أي أمر بتكتبه في <span class="t">Configuration Mode</span> وتضغط <span class="t">Enter</span> <b>بيتطبق فورًا لحظيًا</b> على السويتش في ملف <span class="t">running-config</span>! مفيش زرار "Apply" تستناه — فركز كويس قبل ما تضغط <span class="t">Enter</span>.</p>
 </div>
 
