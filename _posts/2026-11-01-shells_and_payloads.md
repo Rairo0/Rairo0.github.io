@@ -1,8 +1,8 @@
 ---
 title: "Shells Types & Payloads: Reverse, Bind, and Web Shells"
 date: 2026-11-01
-categories: [club]
-tags: [club]
+categories: [Club]
+tags: [Club]
 ---
 
 
