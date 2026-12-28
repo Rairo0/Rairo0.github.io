@@ -69,7 +69,8 @@ tags: [CCNA]
 <p>افتراضيًا، اللي يوصل كابل <span class="t">Console</span> بالسويتش بيدخل من غير أي باسورد! عشان نطلب باسورد عند الدخول من الـ <span class="t">Console</span>، بندخل على <span class="t">line console 0</span> ونكتب أمرين: <span class="t">password</span> لتحديد الكلمة، و <span class="t">login</span> لتفعيل السؤال عن الباسورد.</p>
 </div>
 
-<div class="cli">SW1(config)# line console 0
+<div class="cli">
+SW1(config)# line console 0<br>
 SW1(config-line)# password CiscoConPass
 <br>
 SW1(config-line)# login
@@ -102,8 +103,9 @@ SW1(config-line)# exit</div>
 
 <div class="cli">! إعداد Enable Secret (الآمن)
 SW1(config)# enable secret MyStrongSecret
-
+<br>
 ! تشفير أي باسوردات نصية أخرى (زي باسورد الـ Console) لتظهر Type 7 بدل Clear Text
+<br>
 SW1(config)# service password-encryption</div>
 
 <div class="box amber">
@@ -117,14 +119,15 @@ SW1(config)# service password-encryption</div>
 </div>
 
 </div>
-
+<!--
 ```mermaid
 flowchart LR
-    S1["1️⃣ hostname SW1"] --> S2["2️⃣ ip domain-name corp.local"]
-    S2 --> S3["3️⃣ crypto key generate rsa<br/>(modulus 1024 / 2048)"]
-    S3 --> S4["4️⃣ username admin secret ..."]
-    S4 --> S5["5️⃣ line vty 0 15<br/>login local<br/>transport input ssh"]
+    S1["1️⃣ hostname SW1"] -> S2["2️⃣ ip domain-name corp.local"]
+    S2 -> S3["3️⃣ crypto key generate rsa<br/>(modulus 1024 / 2048)"]
+    S3 -> S4["4️⃣ username admin secret ..."]
+    S4 -> S5["5️⃣ line vty 0 15<br/>login local<br/>transport input ssh"]
 ```
+-->
 
 <div class="ccna" dir="rtl">
 
@@ -137,14 +140,14 @@ flowchart LR
 <div class="step"><div class="num">5</div><div><b>تأمين خطوط الدخول عن بُعد (<span class="t">line vty 0 15</span>):</b> نكتب <span class="t">login local</span> عشان يطلب <span class="t">Username + Password</span>، ونكتب <span class="t">transport input ssh</span> عشان <b>نمنع <span class="t">Telnet</span></b> ونسمح بـ <span class="t">SSH</span> فقط!</div></div>
 </div>
 
-<div class="cli">SW1(config)# hostname SW1
-SW1(config)# ip domain-name corp.local
-SW1(config)# crypto key generate rsa modulus 2048
-SW1(config)# ip ssh version 2
-SW1(config)# username ahmed secret StrongPass123
-SW1(config)# line vty 0 15
-SW1(config-line)# login local
-SW1(config-line)# transport input ssh
+<div class="cli">SW1(config)# hostname SW1<br>
+SW1(config)# ip domain-name corp.local<br>
+SW1(config)# crypto key generate rsa modulus 2048<br>
+SW1(config)# ip ssh version 2<br>
+SW1(config)# username ahmed secret StrongPass123<br>
+SW1(config)# line vty 0 15<br>
+SW1(config-line)# login local<br>
+SW1(config-line)# transport input ssh<br>
 SW1(config-line)# exit</div>
 
 <div class="box gray">
@@ -167,21 +170,23 @@ SW1# show ssh</div>
 <p><b>معلومة مهمة:</b> واجهة <span class="t">interface vlan 1</span> بتيجي <span class="t">shutdown</span> افتراضيًا، فلازم تكتب تحتها <span class="t">no shutdown</span>!</p>
 </div>
 
-<div class="cli">! إعداد IP ثابت (Static) على الـ SVI
-SW1(config)# interface vlan 1
-SW1(config-if)# ip address 192.168.1.2 255.255.255.0
-SW1(config-if)# no shutdown
-SW1(config-if)# exit
+<div class="cli">! إعداد IP ثابت (Static) على الـ SVI<br>
+SW1(config)# interface vlan 1<br>
+SW1(config-if)# ip address 192.168.1.2 255.255.255.0<br>
+SW1(config-if)# no shutdown<br>
+SW1(config-if)# exit<br>
 
 ! إعداد الـ Default Gateway (في Global Config Mode — مهم لو بتديره من شبكة تانية!)
-SW1(config)# ip default-gateway 192.168.1.1
-
+<br>
+SW1(config)# ip default-gateway 192.168.1.1<br>
+<br>
 ! (اختياري) لو عايز السويتش ياخد IP و Gateway تلقائيًا من DHCP Server:
-! SW1(config-if)# ip address dhcp</div>
+! <br>
+SW1(config-if)# ip address dhcp</div>
 
-<div class="cli">! أوامر التحقق من إعدادات الـ IP والـ SVI
-SW1# show interfaces vlan 1
-SW1# show ip interface brief
+<div class="cli">! أوامر التحقق من إعدادات الـ IP والـ SVI<br>
+SW1# show interfaces vlan 1<br>
+SW1# show ip interface brief<br>
 SW1# show ip default-gateway</div>
 
 <h2 class="sec">رابعاً: أوامر تحسين بيئة العمل (<span class="t">Miscellaneous Lab &amp; Admin Settings</span>)</h2>
@@ -200,11 +205,11 @@ SW1# show ip default-gateway</div>
 </tbody>
 </table></div>
 
-<div class="cli">SW1(config)# no ip domain-lookup
-SW1(config)# line console 0
-SW1(config-line)# logging synchronous
-SW1(config-line)# exec-timeout 5 0
-SW1(config-line)# history size 50
+<div class="cli">SW1(config)# no ip domain-lookup<br>
+SW1(config)# line console 0<br>
+SW1(config-line)# logging synchronous<br>
+SW1(config-line)# exec-timeout 5 0<br>
+SW1(config-line)# history size 50<br>
 SW1(config-line)# exit</div>
 
 <h2 class="sec">الخلاصة</h2>
