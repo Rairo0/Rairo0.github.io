@@ -49,7 +49,7 @@ tags: [CCNA]
 <div class="ccna" dir="rtl">
 
 <div class="box blue">
-<div class="ttl">ماذا سنتعلم في هذه السيشن؟</div>
+<div class="ttl">هنتكلم عن ايه في سيشن النهاردة ؟</div>
 <p>في <span class="t">Module 1</span> عرفنا إن السويتش جهاز <span class="t">Layer 2</span> ذكي بيوجه الـ <span class="t">Ethernet Frames</span> بناءً على الـ <span class="t">MAC Address</span> بدل ما يبعتها للكل زي الـ <span class="t">Hub</span>. النهارده هنفتح الصندوق الأسود بتاع السويتش ونفهم بالتفصيل الممل إزاي بيفكر وبياخد قراره في أجزاء من الميكروثانية:</p>
 <ul>
 <li>1. المهام الأساسية للسويتش (<span class="t">Switching Logic</span>).</li>
