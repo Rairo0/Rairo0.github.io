@@ -3,6 +3,7 @@ title: "010-CCNA: How Ethernet Switches Work"
 date: 2025-10-01
 categories: [CCNA]
 tags: [CCNA]
+mermaid: true
 ---
 
 <style>
@@ -82,21 +83,21 @@ tags: [CCNA]
 </div>
 
 </div>
-<!--
+
 ```mermaid
 flowchart TD
     IN["📩 وصول Ethernet Frame على Port X"] -> LEARN["1️⃣ Learning<br/>فحص Source MAC Address<br/>هل هو مسجّل في MAC Table؟"]
-    LEARN ->|"لا"| ADD["➕ إضافة Source MAC + Port X<br/>وضبط Aging Timer = 300s"]
-    LEARN ->|"نعم"| RESET["🔄 تصفير / تجديد Aging Timer<br/>(أو تحديث البورت لو اتغير)"]
-    ADD -> LOOKUP["2️⃣ Lookup<br/>فحص Destination MAC Address"]
-    RESET -> LOOKUP
-    LOOKUP ->|"Broadcast (FFFF.FFFF.FFFF)<br/>أو Multicast"| FLOOD["📢 Flooding<br/>إرسال لكل البورتات في نفس الـ VLAN<br/>ما عدا Port X"]
-    LOOKUP ->|"Unknown Unicast<br/>(غير موجود في الجدول)"| FLOOD
-    LOOKUP ->|"Known Unicast<br/>(موجود على Port Y)"| CHECKهل Port Y == Port X؟
-    CHECK ->|"لا (بورت مختلف)"| FWD["🎯 Forwarding<br/>إرسال للـ Port Y فقط"]
-    CHECK ->|"نعم (نفس البورت)"| FILT["🚫 Filtering (Discard)<br/>تجاهل الـ Frame"]
+    LEARN -->|"لا"| ADD["➕ إضافة Source MAC + Port X<br/>وضبط Aging Timer = 300s"]
+    LEARN -->|"نعم"| RESET["🔄 تصفير / تجديد Aging Timer<br/>(أو تحديث البورت لو اتغير)"]
+    ADD --> LOOKUP["2️⃣ Lookup<br/>فحص Destination MAC Address"]
+    RESET --> LOOKUP
+    LOOKUP -->|"Broadcast (FFFF.FFFF.FFFF)<br/>أو Multicast"| FLOOD["📢 Flooding<br/>إرسال لكل البورتات في نفس الـ VLAN<br/>ما عدا Port X"]
+    LOOKUP -->|"Unknown Unicast<br/>(غير موجود في الجدول)"| FLOOD
+    LOOKUP -->|"Known Unicast<br/>(موجود على Port Y)"| CHECKهل Port Y == Port X؟
+    CHECK -->|"لا (بورت مختلف)"| FWD["🎯 Forwarding<br/>إرسال للـ Port Y فقط"]
+    CHECK -->|"نعم (نفس البورت)"| FILT["🚫 Filtering (Discard)<br/>تجاهل الـ Frame"]
 ```
--->
+
 <div class="ccna" dir="rtl">
 
 <h3 class="s3">سيناريو عملي كامل: <span class="t">PC1</span> عايز يبعت رسالة لـ <span class="t">PC2</span></h3>
