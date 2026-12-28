@@ -71,7 +71,9 @@ tags: [CCNA]
 
 <div class="cli">SW1(config)# line console 0
 SW1(config-line)# password CiscoConPass
+<br>
 SW1(config-line)# login
+<br>
 SW1(config-line)# exit</div>
 
 <h3 class="s3">2. تأمين <span class="t">Privileged EXEC Mode</span> (<span class="t">enable secret</span> vs <span class="t">enable password</span>)</h3>
