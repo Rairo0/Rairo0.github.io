@@ -3,6 +3,7 @@ title: "009-CCNA: Cisco IOS CLI Basics & Navigation"
 date: 2025-10-01
 categories: [CCNA,]
 tags: [CCNA]
+mermaid: true
 ---
 
 <style>
