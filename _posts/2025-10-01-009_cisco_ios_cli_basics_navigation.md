@@ -210,16 +210,17 @@ flowchart TD
 
 <h3 class="s3">مثال عملي من الـ <span class="t">CLI</span> على التنقل بين الـ <span class="t">Modes</span></h3>
 
-<div class="cli">Switch&gt; enable
-Switch# configure terminal
-Switch(config)# hostname SW1
-SW1(config)# line console 0
-SW1(config-line)# password cisco
-SW1(config-line)# login
-SW1(config-line)# interface FastEthernet 0/1
-SW1(config-if)# speed 100
-SW1(config-if)# exit
-SW1(config)# end
+<div class="cli">
+Switch&gt; enable<br>
+Switch# configure terminal<br>
+Switch(config)# hostname SW1<br>
+SW1(config)# line console 0<br>
+SW1(config-line)# password cisco<br>
+SW1(config-line)# login<br>
+SW1(config-line)# interface FastEthernet 0/1<br>
+SW1(config-if)# speed 100<br>
+SW1(config-if)# exit<br>
+SW1(config)# end<br>
 SW1#</div>
 
 <div class="box red">
@@ -303,17 +304,18 @@ flowchart LR
 <p>لأن كل تعديلاتك في <span class="t">Configuration Mode</span> بتتكتب في <span class="t">running-config</span> (جوه الـ <span class="t">RAM</span>)، لو الكهرباء قطعت قبل ما تحفظ، تعبك كله راح! عشان تحفظ شغلك في <span class="t">NVRAM</span> بنستخدم الأمر الذهبي ده من <span class="t">Privileged EXEC Mode</span>:</p>
 </div>
 
-<div class="cli">SW1# copy running-config startup-config
-Destination filename [startup-config]? [Press Enter]
-Building configuration...
+<div class="cli">SW1# copy running-config startup-config<br>
+Destination filename [startup-config]? [Press Enter]<br>
+Building configuration...<br>
 [OK]</div>
 
 <div class="box red">
-<div class="ttl">🧹 إزاي تمسح إعدادات السويتش وتبدأ على نظافة في اللاب؟</div>
+<div class="ttl"> إزاي تمسح إعدادات السويتش وتبدأ على نظافة في اللاب؟</div>
 <p>مفيش أمر في <span class="t">Cisco IOS</span> بيمسح الـ <span class="t">running-config</span> مباشرة! الحل إنك تمسح الـ <span class="t">startup-config</span> (بأي أمر من التلاتة دول) وبعدين تعمل إعادة تشغيل (<span class="t">reload</span>):</p>
 </div>
 
-<div class="cli">SW1# erase startup-config     ! (أو write erase أو erase nvram:)
+<div class="cli">
+SW1# erase startup-config     ! (أو write erase أو erase nvram:)<br>
 SW1# reload                   ! يعيد تشغيل السويتش بإعدادات فارغة</div>
 
 <h2 class="sec">الخلاصة</h2>
