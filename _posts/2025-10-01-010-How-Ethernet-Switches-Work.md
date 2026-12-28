@@ -168,19 +168,24 @@ Vlan    Mac Address       Type        Ports
 Total Mac Addresses for this criterion: 2
 
 ! فلترة الجدول حسب VLAN أو Interface أو MAC محدد
-SW1# show mac address-table dynamic vlan 1
-SW1# show mac address-table dynamic interface Fa0/1
-SW1# show mac address-table dynamic address 0200.1111.1111
-
+<br>
+SW1# show mac address-table dynamic vlan 1<br>
+SW1# show mac address-table dynamic interface Fa0/1<br>
+SW1# show mac address-table dynamic address 0200.1111.1111<br>
+<br>
 ! عرض عدد العناوين الحالية والمساحة المتبقية في الجدول
+<br>
 SW1# show mac address-table count
-
+<br>
 ! عرض وتعديل الـ Aging Time (مثلاً تغييره إلى 600 ثانية)
-SW1# show mac address-table aging-time
+<br>
+SW1# show mac address-table aging-time<br>
 SW1(config)# mac address-table aging-time 600
-
+<br>
 ! مسح العناوين الديناميكية من الجدول (كليًا أو جزئيًا)
+<br>
 SW1# clear mac address-table dynamic
+<br>
 SW1# clear mac address-table dynamic interface Fa0/1</div>
 
 <h2 class="sec">رابعاً: جدول الـ <span class="t">MAC</span> لما يكون عندك أكتر من سويتش (<span class="t">Multiple Switches</span>)</h2>
