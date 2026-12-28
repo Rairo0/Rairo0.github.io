@@ -3,6 +3,7 @@ title: "011-CCNA: Basic Switch Management & Security"
 date: 2025-10-01
 categories: [CCNA]
 tags: [CCNA]
+mermaid: true
 ---
 
 <style>
@@ -119,15 +120,14 @@ SW1(config)# service password-encryption</div>
 </div>
 
 </div>
-<!--
+
 ```mermaid
 flowchart LR
-    S1["1️⃣ hostname SW1"] -> S2["2️⃣ ip domain-name corp.local"]
-    S2 -> S3["3️⃣ crypto key generate rsa<br/>(modulus 1024 / 2048)"]
-    S3 -> S4["4️⃣ username admin secret ..."]
-    S4 -> S5["5️⃣ line vty 0 15<br/>login local<br/>transport input ssh"]
+    S1["1️⃣ hostname SW1"] --> S2["2️⃣ ip domain-name corp.local"]
+    S2 --> S3["3️⃣ crypto key generate rsa<br/>(modulus 1024 / 2048)"]
+    S3 --> S4["4️⃣ username admin secret ..."]
+    S4 --> S5["5️⃣ line vty 0 15<br/>login local<br/>transport input ssh"]
 ```
--->
 
 <div class="ccna" dir="rtl">
 
