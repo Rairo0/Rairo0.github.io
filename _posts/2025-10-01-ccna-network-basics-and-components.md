@@ -32,7 +32,7 @@ tags: [CCNA]
 <div class="ccna" dir="rtl">
 <h2 class="sec">إيه هي النيتوورك</h2>
 <div class="box blue">
-<div class="ttl">📌 التعريف</div>
+<div class="ttl">التعريف</div>
 <p>عبارة عن جهازين أو أكثر متصليين ببعض مباشرة أو عن طريق جهاز توصيل (ايه وجه الإستفادة ؟) بنشارك من خلالها بيانات أو موارد</p>
 </div>
 <div class="box purple">
@@ -46,7 +46,7 @@ tags: [CCNA]
 <p>ونعملها <span class="t">Share</span> ونوصلها كلنا ونشتغل عليها عن بعد</p>
 </div>
 <div class="box blue">
-<div class="ttl">🖨️ الـ Hardware والـ resource</div>
+<div class="ttl">الـ Hardware والـ resource</div>
 <p>نروح لجزئية الـ<span class="t">Hardware</span> والـ<span class="t">resource</span> ناخد مثال علي الـ<span class="t">printer</span> في نفس المكتب اللي احنا فيه حاليا ونعتبر اننا 10 موظفين</p>
 <p>بنحتاج نطبع ورق كتير والطابعة متوصلة عند شخص وليكن اسمه (س) وكل ما حد بيحتاج يطبع بيروحله بالداتا علي فلاشة ويطبع من عنده... هكذا</p>
 <p>ودا بيسبب تعطيل للموظف اللي عنده الـ<span class="t">printer</span> وبيخسر الموظفين كلهم وقت كبير خصوصا لو بيطبعو ورق كتير</p>
@@ -55,7 +55,7 @@ tags: [CCNA]
 <p>والمفهومين دول هنتكل عليهم بعدين</p>
 </div>
 <div class="box amber">
-<div class="ttl">🛡️ الـ Data Protection</div>
+<div class="ttl">الـ Data Protection</div>
 <p>تالت حاجة وهي الـ<span class="t">Data Protection</span> المشروع اللي احنا شغالين عليه حاليا مهم جدا ومينفعش يتحذف او يحصله تلف ولو دا حصل هيخسرنا وقت ومجهود كبير</p>
 <p>وعشان نبعد عن الخطر دا ييجي حل بسيط اسمه الـ<span class="t">Backup</span> وهو عبارة عن اننا بناخد نسخة منن الملفات والبرامج كل فترة معينة مثلا كل اسبوع او كل يوم</p>
 <p>او كل ساعة لو الداتا مهمة</p>
