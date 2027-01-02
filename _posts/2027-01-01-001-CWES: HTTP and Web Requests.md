@@ -1,5 +1,5 @@
 ---
-title: "001CWES: HTTP and Web Requests"
+title: "001-CWES: HTTP and Web Requests"
 date: 2027-01-01
 categories: [CWES-prep]
 tags: [CWES, HTTP]
