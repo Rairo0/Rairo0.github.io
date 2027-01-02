@@ -56,7 +56,6 @@ tags: [CWES, HTTP]
 
 <div class="box blue">
 <div class="ttl">خطة السيشن</div>
-<p><b>[Slide 02 — Session Objectives]</b></p>
 <p>النهارده هنتعلم:</p>
 <ul>
 <li>1. يعني إيه <span class="t">HTTP</span> وإزاي الـ <span class="t">URL</span> متركب.</li>
