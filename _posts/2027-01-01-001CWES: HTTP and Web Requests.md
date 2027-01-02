@@ -1,7 +1,7 @@
 ---
 title: "001CWES: HTTP and Web Requests"
 date: 2027-01-01
-categories: [CWES]
+categories: [CWES-prep]
 tags: [CWES, HTTP]
 ---
 
@@ -50,9 +50,8 @@ tags: [CWES, HTTP]
 <div class="ccna" dir="rtl">
 
 <div class="box blue">
-<div class="ttl">ماذا سنتعلم في هذه السيشن؟</div>
-<p><b>[Slide 01 — HTTP and Web Requests]</b></p>
-<p>أهلاً بيك! قبل ما تختبر أي موقع لازم تفهم هو بيتكلم إزاي، وده موضوعنا النهارده. والكورس ده تحضير مستقل لـ CWES، مش تابع لـ Hack The Box ولا معتمد منها.</p>
+<div class="ttl">هنتعلم ايه في السيشن دي؟</div>
+<p> قبل ما تختبر أي موقع لازم تفهم هو بيتكلم إزاي، وده موضوعنا النهارده. والكورس ده تحضير مستقل لـ CWES، مش تابع لـ Hack The Box ولا معتمد منها.</p>
 </div>
 
 <div class="box blue">
@@ -72,14 +71,12 @@ tags: [CWES, HTTP]
 
 <div class="box blue">
 <div class="ttl">الفكرة</div>
-<p><b>[Slide 03 — What Is HTTP?]</b></p>
 <p>تخيل إنك في مطعم: إنت بتطلب، والمطبخ بيجهز، والأكل بيرجعلك. ده بالظبط <span class="t">HTTP (HyperText Transfer Protocol)</span>: الـ <span class="t">Client</span> (المتصفح أو <span class="t">cURL</span>) بيطلب <span class="t">Resource</span>، والـ <span class="t">Server</span> بيعالج الطلب ويرد بيه.</p>
 <p>هو بروتوكول على مستوى الـ <span class="t">Application</span>، وكلمة <span class="t">Hypertext</span> معناها نص فيه لينكات لموارد تانية. البورت الافتراضي <span class="t">80</span>، بس ممكن يتغير من إعدادات السيرفر، فمتفترضش إن مفيش ويب على بورت تاني!</p>
 </div>
 
 <div class="box purple">
 <div class="ttl">تشريح الـ URL</div>
-<p><b>[Slide 04 — Anatomy of a URL]</b></p>
 <p>الـ <span class="t">URL</span> عامل زي العنوان الكامل: مش بس العمارة، ده الدور والشقة كمان. بص على المثال اللي على الشاشة من الشمال لليمين:</p>
 <ul>
 <li><b><span class="t">Scheme</span></b>: البروتوكول، <span class="t">http</span> أو <span class="t">https</span>، وبعده <span class="t">://</span>.</li>
@@ -95,8 +92,7 @@ tags: [CWES, HTTP]
 
 <div class="box blue">
 <div class="ttl">  الرحلة من العنوان للصفحة</div>
-<p><b>[Slide 05 — HTTP Flow]</b></p>
-<p>طب إيه اللي بيحصل لما تكتب <span class="t">inlanefreight.com</span> وتدوس Enter؟ 5 خطوات:</p>
+<p>طب إيه اللي بيحصل لما تكتب <span class="t">example.com</span> وتدوس Enter؟ 5 خطوات:</p>
 <ul>
 <li>1. السيرفر مينفعش نكلمه بالاسم، محتاجين <span class="t">IP</span>. فالمتصفح بيبص الأول في ملف <span class="t">/etc/hosts</span>.</li>
 <li>2. لو ملقاش، بيسأل <span class="t">DNS Server</span> وهو يرد بالـ <span class="t">IP</span>.</li>
@@ -113,7 +109,6 @@ tags: [CWES, HTTP]
 
 <div class="box purple">
 <div class="ttl">أول تعامل مع cURL</div>
-<p><b>[Slide 06 — cURL Basics]</b></p>
 <p>المتصفح بيجمّلك الصفحة، لكن إحنا عايزين نشوف الخام. هنا بييجي دور <span class="t">cURL</span>: أداة <span class="t">command line</span> تنفع للسكريبتات والأوتوميشن.</p>
 <ul>
 <li><span class="t">curl http://info.cern.ch/</span> بيطبعلك الـ <span class="t">HTML</span> زي ما هو. ده موقع أول صفحة ويب في التاريخ، من <span class="t">CERN</span>.</li>
@@ -127,7 +122,6 @@ tags: [CWES, HTTP]
 
 <div class="box red">
 <div class="ttl">المشكلة</div>
-<p><b>[Slide 07 — HTTP vs HTTPS]</b></p>
 <p>عيب <span class="t">HTTP</span> الخطير إن كل حاجة <span class="t">Clear Text</span>. تخيل إنك بتعمل Login على واي فاي كافيه، وحد على نفس الشبكة بيعمل <span class="t">Capture</span>: هيقرأ اليوزر والباسورد زي ما كتبتهم! ده هجوم <span class="t">MiTM (Man-in-the-Middle)</span>.</p>
 <p>الحل <span class="t">HTTPS</span>: البيانات بتتشفر، فاللي يعترضها يشوف stream مش مفهوم. وتعرفه من <span class="t">https://</span> وعلامة القفل، وبورته <span class="t">443</span>.</p>
 <p>بس خلي بالك: التشفير ده مش بيغطي سؤال الـ <span class="t">DNS</span>. لو الـ <span class="t">DNS</span> عندك <span class="t">Clear Text</span>، اسم الموقع اللي بتزوره ممكن يبان. الحل <span class="t">Encrypted DNS</span> (زي <span class="t">DoH</span> أو <span class="t">DoT</span>) أو <span class="t">VPN</span>. ومجرد إنك تكتب <span class="t">8.8.8.8</span> أو <span class="t">1.1.1.1</span> مش كفاية، لازم تفعّل التشفير نفسه.</p>
@@ -135,7 +129,6 @@ tags: [CWES, HTTP]
 
 <div class="box purple">
 <div class="ttl">خطوات الاتصال</div>
-<p><b>[Slide 08 — HTTPS Flow]</b></p>
 <p>لو كتبت <span class="t">http://</span> لموقع بيفرض <span class="t">HTTPS</span>:</p>
 <ul>
 <li>1. الطلب بيروح الأول على بورت <span class="t">80</span>.</li>
@@ -154,7 +147,6 @@ tags: [CWES, HTTP]
 
 <div class="box gray">
 <div class="ttl">الشهادات مع cURL</div>
-<p><b>[Slide 09 — HTTPS with cURL]</b></p>
 <p><span class="t">cURL</span> بيعمل الـ <span class="t">Handshake</span> لوحده. لكن لو الشهادة غلط أو منتهية بيقف ويطلعلك <span class="t">curl: (60)</span>، عشان يحميك من <span class="t">MiTM</span>. في اللاب بتاعك، لو الشهادة مش مظبوطة، استخدم <span class="t">-k</span> عشان يتخطى الفحص.</p>
 <p><b>تحذير:</b> <span class="t">-k</span> للتجارب واللابات بس، لأنك كده بتلغي الحماية.</p>
 </div>
@@ -163,7 +155,6 @@ tags: [CWES, HTTP]
 
 <div class="box blue">
 <div class="ttl">شكل الطلب</div>
-<p><b>[Slide 10 — HTTP Request]</b></p>
 <p>أي تواصل هو طلب ورد. أول سطر في الطلب فيه 3 حاجات بينهم مسافات: <span class="t">Method</span> (عايز تعمل إيه، هنا <span class="t">GET</span>)، و <span class="t">Path</span> (على أنهي مورد، وممكن معاه <span class="t">Query String</span>)، و <span class="t">Version</span>.</p>
 <p>بعده الـ <span class="t">Headers</span> على شكل اسم وقيمة: <span class="t">Host</span> الموقع المقصود، <span class="t">User-Agent</span> مين اللي بيطلب، <span class="t">Cookie</span> بتشيل هنا الـ <span class="t">Session ID</span>. وبعدين سطر فاضي يقفل الـ <span class="t">Headers</span>، وممكن بعده <span class="t">Body</span> فيه بيانات.</p>
 <p>ملحوظة: <span class="t">HTTP/1.x</span> بيتبعت نص مقروء، لكن <span class="t">HTTP/2</span> بيتبعت <span class="t">Binary</span>.</p>
@@ -171,14 +162,12 @@ tags: [CWES, HTTP]
 
 <div class="box green">
 <div class="ttl">شكل الرد</div>
-<p><b>[Slide 11 — HTTP Response]</b></p>
 <p>أول سطر في الرد: الـ <span class="t">Version</span> والـ <span class="t">Status Code</span>، زي <span class="t">200 OK</span>. بعده الـ <span class="t">Headers</span>: <span class="t">Server</span> نوع السيرفر (معلومة مهمة في الـ <span class="t">Recon</span>)، و <span class="t">Set-Cookie</span> السيرفر بيديك <span class="t">Cookie</span>، و <span class="t">Content-Type</span> نوع المحتوى.</p>
 <p>وبعد سطر فاضي ييجي الـ <span class="t">Body</span>: غالبًا <span class="t">HTML</span>، وممكن <span class="t">JSON</span> أو صور أو <span class="t">CSS</span> أو سكريبتات أو <span class="t">PDF</span>.</p>
 </div>
 
 <div class="box purple">
 <div class="ttl">شوف بنفسك</div>
-<p><b>[Slide 12 — Inspecting Traffic]</b></p>
 <p>ضيف <span class="t">-v</span> على <span class="t">cURL</span> وهتشوف المحادثة كلها: السطور اللي قبلها <span class="t">></span> إنت اللي بعتها، واللي قبلها <span class="t"><</span> جاية من السيرفر. ولو الرد <span class="t">401 Unauthorized</span> يبقى المورد محتاج صلاحية. وجرب <span class="t">-vvv</span> بنفسك لتفاصيل أكتر.</p>
 <p>وفي المتصفح دوس <span class="t">F12</span> أو <span class="t">Ctrl+Shift+I</span>، وافتح تاب <span class="t">Network</span> واعمل Refresh. هتلاقي كل طلب بالـ <span class="t">Status</span> والـ <span class="t">Method</span> والـ <span class="t">Path</span>، وتقدر تفلتر بالـ <span class="t">URL</span>. افتح أي طلب، وبص على <span class="t">Response</span> وبعدين <span class="t">Raw</span> عشان تشوف الكود من غير <span class="t">Render</span>.</p>
 </div>
@@ -186,18 +175,12 @@ tags: [CWES, HTTP]
 <h2 class="sec">الخلاصة</h2>
 
 <div class="box green">
-<div class="ttl">اللي طلعنا بيه</div>
-<p><b>[Slide 13 — Session Summary]</b></p>
+<div class="ttl"> </div>
 <ul>
 <li>1. <span class="t">HTTP</span> طلب ورد، والـ <span class="t">URL</span> بيحدد البروتوكول والسيرفر والمورد.</li>
 <li>2. <span class="t">HTTPS</span> بيشفر الاتصال، و <span class="t">-k</span> للتجارب بس.</li>
 <li>3. أي رسالة: أول سطر، <span class="t">Headers</span>، سطر فاضي، <span class="t">Body</span>.</li>
 </ul>
-</div>
-
-<div class="box blue">
-<div class="ttl">اللي جاي</div>
-<p>في السيشن الجاية (<span class="t">Session 2</span>) هنفتح الـ <span class="t">Headers</span> والـ <span class="t">Methods</span> والـ <span class="t">Status Codes</span>. طب تفتكر السيرفر بيعرف إزاي إنت عايز تقرأ ولا تعدّل؟</p>
 </div>
 
 </div>
